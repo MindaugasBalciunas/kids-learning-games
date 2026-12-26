@@ -1,5 +1,10 @@
 # Pakeitimai
 
+## 0.15.6
+
+- Pataisytas mirgėjimas „Android“ telefonuose: telefono vaizdo lustas kartais vieną kadrą sudarkydavo lentą, kalvas ir gėles. Dabar žaidimus piešia procesorius, o lustas tik parodo gatavą vaizdą.
+- Kamuoliukų traukinys ir kiti žaidimai juda sklandžiau; timpos taikinukas nebeįsijunginėja ir nebeišsijunginėja.
+
 ## 0.15.5
 
 - Vardo tarimas: balsas dabar linksniuoja vardą pagal sakinį, kai ⚙️ įrašyta, kaip jį tarti (anksčiau visur sakydavo tą pačią formą). Naujas mygtukas „🔊 Išbandyti balsą“.
