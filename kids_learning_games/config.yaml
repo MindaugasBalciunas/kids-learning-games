@@ -1,6 +1,6 @@
 name: "Mokausi žaisdamas"
 description: "Lithuanian learning games for kids (games.pzm.lt)"
-version: "0.18.0"
+version: "0.18.1"
 slug: "kids_learning_games"
 url: https://github.com/MindaugasBalciunas/kids-learning-games
 init: false

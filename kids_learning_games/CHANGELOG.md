@@ -1,5 +1,11 @@
 # Pakeitimai
 
+## 0.18.1
+
+- Statistikos puslapis: pataisyta klaida „Blocked.“ jungiantis su teisingu slaptažodžiu.
+- Balsas: žaidimai palaukia, kol įrenginys įkels lietuvišką balsą, ir nebepradeda kalbėti svetimu.
+- ⚙️ matosi, kuris balsas naudojamas, o jei lietuviško nėra – kaip jį gauti.
+
 ## 0.18.0
 
 Visi žaidimai dabar mokosi kartu su vaiku – nuo 4 iki 8 metų.
