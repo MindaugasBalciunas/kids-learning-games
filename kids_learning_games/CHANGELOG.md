@@ -1,5 +1,14 @@
 # Pakeitimai
 
+## 0.17.0
+
+- 🚗 Naujas žaidimas „Dovanų mašinytė“: lapinas veža dovanas po snieguotą kalnų miestelį. Vaikas suranda namą su teisinga raide, skaičiumi arba sudėties atsakymu – ir ten sustoja.
+- Valdyti paprasta: laikyk pirštą ekrane, ir mašinytė važiuos ten link, arba paliesk namą – nuvažiuos pati. Kompiuteryje – rodyklės ir tarpas (pypsėti).
+- Pristačius penkias dovanas aikštėje sušvinta didžioji eglė, o miestelis pasikeičia: žiemos naktis, žiemos rytas, šiaurės pašvaistė, rudens vakaras, vasaros naktis. Metą galima perjungti ir mygtuku.
+- Režimas „Tiesiog važiuok“ – be užduočių: rink žvaigždutes, čiuožk ežero ledu, purtyk sniegą nuo eglių.
+- Suklydus nieko neprarandi, o po kelių bandymų teisingą namą parodo šviesos stulpas.
+- Telefone atsakymo kortelė („2 + 6 = 8“) nebenukerpama.
+
 ## 0.16.0
 
 - Naujas privatus statistikos puslapis tėvams: kas žaidė, ką, kada ir kiek laiko, iš kurio įrenginio ir IP adreso; kurias raides ir skaičius painioja, ką jau moka; šachmatų ir šaškių rezultatai; kaip sklandžiai veikia žaidimai. Atidaromas tik namų tinkle ir tik su slaptažodžiu.
