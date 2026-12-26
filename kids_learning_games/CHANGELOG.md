@@ -1,5 +1,9 @@
 # Pakeitimai
 
+## 0.15.4
+
+- Programos kodas perkeltas į privačią saugyklą. Žaidimai nepasikeitė.
+
 ## 0.15.3
 
 - Programa Home Assistant įdiegiama iš paruošto atvaizdo – atnaujinimai greitesni. Žaidimai nepasikeitė.
