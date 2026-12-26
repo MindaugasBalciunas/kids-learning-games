@@ -1,5 +1,26 @@
 # Pakeitimai
 
+## 0.18.0
+
+Visi žaidimai dabar mokosi kartu su vaiku – nuo 4 iki 8 metų.
+
+- **Užduotys pagal vaiką.** Dažniau klausiama to, ko jis dar nemoka; suklydus tas pats grįžta po kelių užduočių. Sekasi – truputį sunkiau, nesiseka – lengviau. Mažiausiems raidės atsiranda po kelias, ne visa abėcėlė iš karto.
+- **Užduotys pagal amžių.** 4 m. – pirmas garsas ir skaičiavimas iki 5; 6 m. – trūkstama raidė („k?tė“), skaičių eilė, atimtis; 7–8 m. – skaičiai iki 20, „7 + ? = 12“, daugyba, žodžiais užrašyti skaičiai. Amžius nustatomas ⚙️.
+- **Užduotis visą laiką matoma** didelė viršuje (anksčiau po dviejų sekundžių dingdavo). Palietus – pakartojama balsu.
+- 🦉 **Mini iššūkis tarp lygių**: du trys klausimai iš to, ką vaikas žaidžia rečiausiai (laikrodis, pinigai, formos, raštai, „kas netinka“). Praleisti ar išeiti negalima, bet ir užstrigti neįmanoma – klaidingi atsakymai dingsta. Už įveiktą – dvi žvaigždutės. Ne dažniau kaip kas kelias minutes, žaidimuose dviese jo nėra.
+- 💡 **Pamokėlės**: suklydus su laikrodžiu ar veiksmais parodoma, kaip tai veikia – rodyklės paaiškinamos po vieną, taškai pridedami ar išbraukiami skaičiuojant balsu. Jei tema sekasi sunkiai, pavyzdys parodomas iš anksto ir ji pasitaiko dažniau.
+- 🔊 **Nereikia mokėti skaityti**: suklydus klausimas pakartojamas balsu, ilgiau patylėjus – irgi, o palietus užduotį viršuje jis ištariamas visuose žaidimuose.
+- ✏️ **Rašau raides, skaičius ir savo vardą**: brūkšnys po brūkšnio, teisinga tvarka ir kryptimi, o paskui – be takelio.
+- 📖 **Skaitau**: perskaityk žodį ir rask paveikslėlį – balionuose, timpoje, mašinytėje ir atminties kortelėse.
+- 🧱 Raidžių tetris moko rašyti žodį: figūrėlė laukia, kol parinksi kitą raidę. Vyresniems – skaičiavimas kas du.
+- 😋 Skaičiuok: nauja atimtis – suvalgyk obuolius ir suskaičiuok, kiek liko.
+- 🔺 Spalvos ir formos: „paliesk mažą raudoną trikampį“.
+- 🕓 Laikrodis: ketvirčiai („Be ketvirčio ketvirta“).
+- ⚡ Kas greitesnis: kiekvienas vaikas gauna savo amžiaus užduotis ir sprendžia savo tempu.
+- 🚂 Kamuoliukai: tinka A ir a, 5, penki taškai ir 4+1. 🚌 Autobusai: matosi, kas laukia ir kiek jų.
+- 🃏 Atmintis: naujos poros – A ir a, žodis ir paveikslėlis, veiksmas ir atsakymas; kortelių skaičius pagal amžių.
+- Raidė „Į“ nebepanaši į šauktuką; pataisyti linksniai („penkis kamuoliukus“, „dvi morkos“).
+
 ## 0.17.0
 
 - 🚗 Naujas žaidimas „Dovanų mašinytė“: lapinas veža dovanas po snieguotą kalnų miestelį. Vaikas suranda namą su teisinga raide, skaičiumi arba sudėties atsakymu – ir ten sustoja.
