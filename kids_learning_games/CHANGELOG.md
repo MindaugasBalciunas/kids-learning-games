@@ -1,5 +1,9 @@
 # Pakeitimai
 
+## 0.15.5
+
+- Vardo tarimas: balsas dabar linksniuoja vardą pagal sakinį, kai ⚙️ įrašyta, kaip jį tarti (anksčiau visur sakydavo tą pačią formą). Naujas mygtukas „🔊 Išbandyti balsą“.
+
 ## 0.15.4
 
 - Programos kodas perkeltas į privačią saugyklą. Žaidimai nepasikeitė.
