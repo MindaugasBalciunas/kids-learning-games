@@ -1,0 +1,12 @@
+configuration:
+  stats_password:
+    name: Statistics password
+    description: >-
+      Turns on the private page that shows who played, what and for how long:
+      http://<this box>:8098, on your home network only. Type a long password you
+      use nowhere else, save and restart. It is then stored only as a hash, and a
+      marker ("saved-as-hash:…") takes its place here. Empty the field to turn the
+      statistics off; what was collected stays until you delete it on the page.
+network:
+  8080/tcp: The games (Nginx Proxy Manager sends games.pzm.lt here)
+  8098/tcp: Statistics page, home network only. Never forward it or proxy it.

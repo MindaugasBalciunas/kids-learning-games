@@ -1,6 +1,6 @@
 name: "Mokausi žaisdamas"
 description: "Lithuanian learning games for kids (games.pzm.lt)"
-version: "0.15.6"
+version: "0.16.0"
 slug: "kids_learning_games"
 url: https://github.com/MindaugasBalciunas/kids-learning-games
 init: false
@@ -10,8 +10,16 @@ arch:
   - aarch64
   - amd64
 
-# Tik statiniai failai, jokių HA API, jokių duomenų katalogų.
+# Žaidimai – statiniai failai. Statistika (tik nustačius slaptažodį) – atskiras puslapis
+# namų tinkle; /data laikomi tik jos įrašai. Jokių Home Assistant teisių.
 ports:
   8080/tcp: 8097
+  8098/tcp: 8098
 ports_description:
   8080/tcp: "Žaidimai (Nginx Proxy Manager: games.pzm.lt → HA:8097)"
+  8098/tcp: "Statistics page, home network only (never forward it or proxy it)"
+
+options:
+  stats_password: ""
+schema:
+  stats_password: password?

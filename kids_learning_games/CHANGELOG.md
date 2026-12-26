@@ -1,5 +1,13 @@
 # Pakeitimai
 
+## 0.16.0
+
+- Naujas privatus statistikos puslapis tėvams: kas žaidė, ką, kada ir kiek laiko, iš kurio įrenginio ir IP adreso; kurias raides ir skaičius painioja, ką jau moka; šachmatų ir šaškių rezultatai; kaip sklandžiai veikia žaidimai. Atidaromas tik namų tinkle ir tik su slaptažodžiu.
+- **Kaip įjungti:** Home Assistant → Mokausi žaisdamas → Configuration → „Statistics password“, išsaugoti ir paleisti iš naujo. Tada atidaryti `http://<Home Assistant adresas>:8098`. Kol slaptažodžio nėra, nieko nekaupiama.
+- Vaikų vardai niekur nesiunčiami – juos su žaidėjais susiejate patys tame puslapyje.
+- 🏅 „Ką aš moku“ vaikams: išmoktos raidės ir skaičiai užsidega, sudėtis ir laikrodis auga nuo daigelio iki medžio, matosi savaitės dienos ir nugalėti varžovai. Klaidų ir palyginimų nėra.
+- ⚙️ Naujas pasirinkimas „Priminti pailsėti“: po nustatyto laiko per dieną, baigus raundą, pasirodo švelnus priminimas (iš pradžių išjungta).
+
 ## 0.15.6
 
 - Pataisytas mirgėjimas „Android“ telefonuose: telefono vaizdo lustas kartais vieną kadrą sudarkydavo lentą, kalvas ir gėles. Dabar žaidimus piešia procesorius, o lustas tik parodo gatavą vaizdą.
